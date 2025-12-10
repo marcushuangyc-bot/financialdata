@@ -33,6 +33,11 @@ try:
     connection.commit()
     print("数据插入成功！")
 
+
+
+
+
+
 except Exception as e:
     print("错误：", e)
 
